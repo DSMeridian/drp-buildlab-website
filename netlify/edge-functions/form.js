@@ -35,6 +35,17 @@
  *     the same name): for the hand-over.
  * Without one set, that half is skipped; without both this answers 503 and
  * the form still succeeds through Netlify.
+ *
+ * Quote requests sent from the chat assistant (bron=chat) also go to the n8n
+ * lead pipeline ("DRP · 01 Lead intake"), the way the Tinrate poller sent
+ * Tinrate leads: site review, draft quotation or demo website, each approved
+ * by us before the visitor hears anything. The draft quotation reaches the
+ * client zone under the same submission-id, so it joins this lead rather
+ * than making a second one. This runs after the answer and never fails the
+ * form: n8n may be offline.
+ *   N8N_INTAKE_URL     the Lead intake webhook (…/webhook/drp-lead-intake)
+ *   N8N_INTAKE_HEADER  header name of the n8n credential "DRP intake token"
+ *   N8N_INTAKE_TOKEN   its value
  */
 
 const RESEND_URL = 'https://api.resend.com/emails';
@@ -70,6 +81,7 @@ const EMAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
 /* The client zone's own check (submissionKey in src/leads/handler.js). */
 const SUBMISSION_ID = /^[A-Za-z0-9-]{8,64}$/;
 const HANDOVER_TIMEOUT = 8000;
+const INTAKE_TIMEOUT = 10000;
 
 const RATE_LIMIT  = 5;
 const RATE_WINDOW = 10 * 60 * 1000; // 10 minutes per IP
@@ -146,6 +158,13 @@ export default async (request, context) => {
     mail ? sendEmail(mail, { form, get, email, page, sid: validSid ? sid : '', country: context?.geo?.country?.code }) : null,
     zone && validSid ? handOver(zone, { formName, form, get, sid, referer }) : null,
   ]);
+  if ((sent?.ok || stored?.ok) && get('bron') === 'chat' && validSid) {
+    const intake = intakeConfig();
+    if (intake) {
+      const job = toIntake(intake, { form, get, sid, referer });
+      if (context?.waitUntil) context.waitUntil(job); else await job;
+    }
+  }
   if (sent?.ok || stored?.ok) return json(200, { sent: !!sent?.ok, stored: !!stored?.ok });
   return json(502, { error: [sent?.error, stored?.error].filter(Boolean).join('; ') });
 };
@@ -232,6 +251,32 @@ async function handOver({ url, secret }, { formName, form, get, sid, referer }) 
   } catch (err) {
     console.error('form: the client zone could not be reached', err.message);
     return { ok: false, error: 'the client zone could not be reached' };
+  }
+}
+
+function intakeConfig() {
+  const url = String(Deno.env.get('N8N_INTAKE_URL') || '').trim();
+  const header = String(Deno.env.get('N8N_INTAKE_HEADER') || '').trim();
+  const token = Deno.env.get('N8N_INTAKE_TOKEN') || '';
+  return /^https:\/\//.test(url) && header && token ? { url, header, token } : null;
+}
+
+/* The shape "DRP · 01 Lead intake" reads: its normalizer takes the fields
+   from `lead` by their Dutch form names, the language from the referrer's
+   path, and keys the lead on the submission-id. */
+async function toIntake({ url, header, token }, { form, get, sid, referer }) {
+  const lead = { 'submission-id': sid, referrer: referer };
+  for (const [k] of form.fields) if (get(k)) lead[k] = get(k);
+  try {
+    const res = await fetch(url, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', [header]: token, 'ngrok-skip-browser-warning': '1' },
+      body: JSON.stringify({ source: 'chat', lead_id: sid, lead }),
+      signal: AbortSignal.timeout(INTAKE_TIMEOUT),
+    });
+    if (!res.ok) console.error('form: n8n lead intake answered', res.status);
+  } catch (err) {
+    console.error('form: n8n lead intake could not be reached', err.message);
   }
 }
 
