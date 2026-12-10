@@ -301,22 +301,55 @@
 /* phones: the panel has its own close button, so the launcher steps aside */
 @media (max-width:480px){.chat-panel-open .chat-toggle{display:none}}
 
-/* Tinrate Concierge (loaded by a Custom HTML tag in Google Tag Manager,
-   GTM-T5V7GG6G, only after the visitor allows Analytics): while its widget
-   is on the page, our own chat steps aside so visitors see one assistant,
-   not two. Tied to the widget being visible (Tinrate sets data-tin-shown
-   once the widget reports ready), not to its script loading, so our chat
-   stays when the embed never comes up and returns when Tinrate unmounts:
-   consent withdrawn, or the widget stops (trial ended). A visitor who
-   refuses keeps this chat. */
+/* Tinrate Concierge, if its GTM tag (GTM-T5V7GG6G) still runs: while its
+   widget is on the page, our own chat steps aside so visitors see one
+   assistant, not two. Tied to the widget being visible (Tinrate sets
+   data-tin-shown once ready), so our chat is back as soon as the tag is
+   paused. Remove together with the tag. */
 html:has([id^="tinrate-embed-wrap-"][data-tin-shown]) .chat-toggle,
-html:has([id^="tinrate-embed-wrap-"][data-tin-shown]) .chat-panel{display:none!important}
+html:has([id^="tinrate-embed-wrap-"][data-tin-shown]) .chat-panel,
+html:has([id^="tinrate-embed-wrap-"][data-tin-shown]) .chat-teaser{display:none!important}
 
-/* Tinrate consent card (chat.js): shown on top of our chat to a visitor who
-   has not allowed Analytics. Both buttons weigh the same, as in the banner. */
-.chat-tin{flex-shrink:0;padding:.8rem 1rem;background:#f4f6fb;border-bottom:1px solid #e3e7ef;color:#0b0b0c;font-size:.8rem;line-height:1.45}
-.chat-tin[hidden]{display:none}
-.chat-tin p{margin:0 0 .55rem}
-.chat-tin-btns{display:flex;flex-wrap:wrap;gap:.4rem}
-.chat-tin-btns button{flex:1 1 auto;font:inherit;font-size:.78rem;font-weight:600;padding:.4rem .8rem;border-radius:20px;border:1px solid #c9d0de;background:#fff;color:#0b0b0c;cursor:pointer}
-.chat-tin-btns button:hover{border-color:var(--electric,#1f5eff);color:var(--electric,#1f5eff)}
+/* ── Assistant additions (Dec 2026) ── */
+.chat-hd-btn{background:none;border:none;cursor:pointer;padding:.25rem;color:rgba(255,255,255,.5);line-height:0;transition:color .15s}
+.chat-hd-btn:hover{color:#fff}
+.chat-hd-btn:disabled{opacity:.35;cursor:default}
+.chat-hd-btn svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.chat-hd-reset svg{width:16px;height:16px}
+.chat-hd-btn:focus-visible,.chat-toggle:focus-visible,.chat-chip:focus-visible,.chat-send:focus-visible{outline:2px solid #1f5eff;outline-offset:2px}
+
+.chat-msg.bot a{color:#1f5eff;text-decoration:underline;text-underline-offset:2px;font-weight:600}
+.chat-msg.bot a:hover{color:#0b0b0c}
+.chat-chip-cta{background:#1f5eff;border-color:#1f5eff;color:#fff;font-weight:600}
+.chat-chip-cta:hover{background:#0b0b0c;border-color:#0b0b0c}
+.chat-chips{max-height:7.5rem;overflow-y:auto}
+.chat-chip{white-space:normal;text-align:start}
+
+/* the contact form inside the conversation */
+.chat-form{align-self:stretch;background:#fff;border:1px solid #dfe4ee;border-radius:12px;padding:.8rem .85rem;display:flex;flex-direction:column;gap:.5rem;font-size:.78rem;box-shadow:0 2px 10px rgba(11,11,12,.05)}
+.chat-f{display:flex;flex-direction:column;gap:.2rem}
+.chat-f label{font-weight:600;color:#0b0b0c}
+.chat-f input,.chat-f textarea{font:inherit;font-size:.82rem;padding:.42rem .6rem;border:1px solid #d0d6e2;border-radius:8px;background:#f8f9fb;color:#0b0b0c;resize:vertical;width:100%;box-sizing:border-box}
+.chat-f input:focus,.chat-f textarea:focus{outline:none;border-color:#1f5eff;background:#fff}
+.chat-f-check{flex-direction:row;align-items:flex-start;gap:.45rem}
+.chat-f-check input{width:auto;margin:.15rem 0 0;flex-shrink:0;accent-color:#1f5eff}
+.chat-f-check label{font-weight:400;line-height:1.4;color:#3a3f4a}
+.chat-f-check a{color:#1f5eff}
+.chat-f-note{margin:0;color:#6b7383;font-size:.72rem}
+.chat-f-err{margin:0;color:#9a3b00;font-size:.74rem}
+.chat-f-err[hidden]{display:none}
+.chat-f-send{font:inherit;font-size:.82rem;font-weight:700;padding:.55rem .9rem;border:none;border-radius:20px;background:#1f5eff;color:#fff;cursor:pointer;transition:background .15s}
+.chat-f-send:hover:not(:disabled){background:#0b0b0c}
+.chat-f-send:disabled{opacity:.5;cursor:wait}
+.chat-sent{background:#e9f8ef!important;color:#0d5c2e!important}
+
+/* one nudge per visit, beside the launcher */
+.chat-teaser{position:fixed;z-index:811;right:calc(var(--dock-right) + var(--dock-size) + 12px);bottom:calc(var(--dock-bottom) + var(--dock-step) + 6px);max-width:250px;display:flex;align-items:flex-start;gap:.3rem;background:#fff;color:#0b0b0c;border-radius:14px 14px 4px 14px;box-shadow:0 8px 28px rgba(11,11,12,.18);padding:.6rem .5rem .6rem .85rem;animation:chat-teaser-in .3s ease-out}
+.chat-teaser[hidden]{display:none}
+.chat-teaser-text{font:inherit;font-size:.8rem;line-height:1.4;text-align:start;background:none;border:none;padding:0;color:inherit;cursor:pointer}
+.chat-teaser-x{font:inherit;font-size:1rem;line-height:1;background:none;border:none;color:#8a93a3;cursor:pointer;padding:0 .2rem}
+.chat-teaser-x:hover{color:#0b0b0c}
+.chat-panel-open .chat-teaser,.menu-open .chat-teaser{display:none!important}
+@keyframes chat-teaser-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.chat-teaser{animation:none}.chat-panel{transition:none}}
+@media (max-width:480px){.chat-teaser{max-width:calc(100vw - var(--dock-right) - var(--dock-size) - 2rem)}}

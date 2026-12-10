@@ -13,6 +13,8 @@
 [build]
   # The site is the redesign, generated into concept/ by
   #   node tools/concept/build.js && node tools/concept/localize.js
+  # then refresh what the chat assistant knows (data/chat-knowledge.json):
+  #   node tools/concept/chat-knowledge.js
   # and committed, like the market pages before it. concept/ carries its own
   # _redirects and _headers (sources in tools/concept/site/). The old src/
   # pages and the market folders at the repository root are no longer
@@ -27,3 +29,5 @@
 #   geo.js   -> /api/geo    visitor country, from Netlify's own edge data
 #   rates.js -> /api/rates  EUR rates, proxied and cached for an hour
 #   blog.js  -> /api/blog   likes and comments under blog articles (BLOG_DATABASE_URL)
+#   chat.js  -> /api/chat   the AI chat assistant, Claude Opus 5.5 (ANTHROPIC_API_KEY);
+#                           imports the Anthropic SDK from esm.sh, pinned
