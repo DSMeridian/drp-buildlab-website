@@ -448,6 +448,7 @@
       body.set('bot-field', '');
       body.set('subject', 'Nieuwe offerteaanvraag via de chat — DRP BuildLab');
       body.set('submission-id', spec.sid);
+      body.set('bron', 'chat'); // /api/form also hands chat leads to the n8n lead pipeline
       body.set('voornaam', first.value.trim());
       body.set('email', email.value.trim());
       if (phone.value.trim()) body.set('telefoon', phone.value.trim());
