@@ -647,10 +647,6 @@
   "en": "Software and security updates",
   "t": "Software- und Sicherheitsupdates"
  },
- "92327b31e33e75f3": {
-  "en": "Backups",
-  "t": "Sicherungen"
- },
  "551dcb10600d7356": {
   "en": "Uptime and error monitoring",
   "t": "Verfügbarkeits- und Fehlerüberwachung"
@@ -1598,10 +1594,6 @@
  "4870ace9c2e09c45": {
   "en": "Maintenance plan, optional",
   "t": "Wartungsplan, optional"
- },
- "141e5f256c830a50": {
-  "en": "Updates, backups, security and SEO checks. Not included in the packages: you choose whether to add it, and you can cancel any month.",
-  "t": "Updates, Datensicherungen, Sicherheits- und SEO-Prüfungen. Nicht in den Paketen enthalten: Sie entscheiden selbst, ob Sie diese Leistungen hinzufügen möchten, und können jeden Monat kündigen."
  },
  "57ba61b182ebbef9": {
   "en": " / month",
@@ -5474,5 +5466,9 @@
  "5712dc382e29cee2": {
   "en": "No, and nobody can promise that. We fix the weak spots we find and tell you what to keep an eye on. With a maintenance plan, we keep your website up to date after the audit.",
   "t": "Nein, das kann niemand versprechen. Wir beheben die Schwachstellen, die wir finden, und sagen Ihnen, worauf Sie achten sollten. Mit einem Wartungsvertrag halten wir Ihre Website auch nach dem Audit aktuell."
+ },
+ "46c934286cc6513f": {
+  "en": "Updates, security and SEO checks. Not included in the packages: you choose whether to add it, and you can cancel any month.",
+  "t": "Updates, Sicherheits- und SEO-Prüfungen. Nicht in den Paketen enthalten: Sie entscheiden selbst, ob Sie diese Leistungen hinzufügen möchten, und können jeden Monat kündigen."
  }
 }

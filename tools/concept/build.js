@@ -167,7 +167,7 @@ const SERVICES = [
     slug: 'onderhoud', name: 'Maintenance plans', em: 'Maintenance <em>plans</em>', from: '€29 / month',
     short: 'Updates, monitoring and changes when you need them. Urgent issues get a response within one working day.',
     intro: 'A website is never finished. With a maintenance plan we keep it safe, fast and findable, and you have a team to call when something needs changing. It is optional, and you can cancel any month.',
-    incl: ['Software and security updates', 'Backups', 'Uptime and error monitoring', 'Regular SEO checks', 'Urgent issues: response within 1 working day', 'Normal requests: response within 3 working days'],
+    incl: ['Software and security updates', 'Uptime and error monitoring', 'Regular SEO checks', 'Urgent issues: response within 1 working day', 'Normal requests: response within 3 working days'],
     opts: [['onderhoud-maandelijks', 'Maintenance plan, monthly', 'Management, updates and monitoring of your website or webshop.'], ['noodreparatie', 'Emergency repair', 'Urgent repair of a problem on a live website, within 24 to 48 hours.'], ['hosting-advies', 'Hosting advice and move', 'An analysis of your hosting and help moving it.']],
     caseSlug: 'hermosa-antwerp',
     faq: [['Am I tied to a contract?', 'No. You can cancel the monthly plan any month, and the website always stays yours.'], ['Do you maintain websites you did not build?', 'Yes. Hermosa Antwerp is an example: we are their IT maintenance partner for a Shopify store we did not build.']]
@@ -857,7 +857,7 @@ pages['prijzen'] = page({
       <ul><li>As many pages as you need</li><li>Webshop, booking system or member portal</li><li>Advanced SEO and Google Ads</li><li>Multilingual websites</li><li>Custom integrations</li></ul>
       <a class="btn" href="${B}/contact/">Request a quote ${arr}</a></div>
   </div>
-  <div class="care rv"><div><h2>Maintenance plan, optional</h2><p>Updates, backups, security and SEO checks. Not included in the packages: you choose whether to add it, and you can cancel any month.</p></div><p class="amt">€29<small> / month</small></p></div>
+  <div class="care rv"><div><h2>Maintenance plan, optional</h2><p>Updates, security and SEO checks. Not included in the packages: you choose whether to add it, and you can cancel any month.</p></div><p class="amt">€29<small> / month</small></p></div>
   <div class="care dark rv"><div><h2>IT and cybersecurity audit</h2><p>We check your website, email and accounts for weak spots, and we fix what we find. If something needs more work, you get a written quote first. <a href="${B}/diensten/it-cybersecurity/">See what is included</a></p></div><p class="amt cap">under €200</p></div>
 </div></section>
 <section class="sec light"><div class="wrap">

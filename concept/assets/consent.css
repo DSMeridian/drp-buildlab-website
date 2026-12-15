@@ -44,6 +44,8 @@
 }
 .ccb-manage:hover{opacity:1}
 
+/* where the banner is as wide as the screen it sits above the chat and WhatsApp buttons, so they never cover its buttons */
+@media (max-width:760px){.ccb{z-index:820}}
 @media (max-width:700px){
   .ccb{left:.6rem;right:.6rem;bottom:.6rem;padding:1rem}
   .ccb-b{flex:1 1 100%}

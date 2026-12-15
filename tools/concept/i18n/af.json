@@ -647,10 +647,6 @@
   "en": "Software and security updates",
   "t": "Sagteware- en sekuriteitsopdaterings"
  },
- "92327b31e33e75f3": {
-  "en": "Backups",
-  "t": "Rugsteun"
- },
  "551dcb10600d7356": {
   "en": "Uptime and error monitoring",
   "t": "Uptime en foutmonitering"
@@ -1598,10 +1594,6 @@
  "4870ace9c2e09c45": {
   "en": "Maintenance plan, optional",
   "t": "onderhoudsplan, opsioneel"
- },
- "141e5f256c830a50": {
-  "en": "Updates, backups, security and SEO checks. Not included in the packages: you choose whether to add it, and you can cancel any month.",
-  "t": "Opdaterings, rugsteun, sekuriteit en SEO-kontroles. Nie ingesluit by die pakkette nie: jy kies of jy dit wil byvoeg, en jy kan enige maand kanselleer."
  },
  "57ba61b182ebbef9": {
   "en": " / month",
@@ -5474,5 +5466,9 @@
  "5712dc382e29cee2": {
   "en": "No, and nobody can promise that. We fix the weak spots we find and tell you what to keep an eye on. With a maintenance plan, we keep your website up to date after the audit.",
   "t": "Nee, en niemand kan dit belowe nie. Ons maak die swak plekke reg wat ons vind en sê vir jou waarvoor om op te let. Met 'n onderhoudsplan hou ons jou webwerf ná die oudit op datum."
+ },
+ "46c934286cc6513f": {
+  "en": "Updates, security and SEO checks. Not included in the packages: you choose whether to add it, and you can cancel any month.",
+  "t": "Opdaterings, sekuriteit en SEO-kontroles. Nie ingesluit by die pakkette nie: jy kies of jy dit wil byvoeg, en jy kan enige maand kanselleer."
  }
 }

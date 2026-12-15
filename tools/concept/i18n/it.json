@@ -647,10 +647,6 @@
   "en": "Software and security updates",
   "t": "Aggiornamenti software e di sicurezza"
  },
- "92327b31e33e75f3": {
-  "en": "Backups",
-  "t": "Copie di sicurezza"
- },
  "551dcb10600d7356": {
   "en": "Uptime and error monitoring",
   "t": "Monitoraggio della disponibilità e degli errori"
@@ -1598,10 +1594,6 @@
  "4870ace9c2e09c45": {
   "en": "Maintenance plan, optional",
   "t": "Piano di manutenzione, facoltativo"
- },
- "141e5f256c830a50": {
-  "en": "Updates, backups, security and SEO checks. Not included in the packages: you choose whether to add it, and you can cancel any month.",
-  "t": "Aggiornamenti, backup, controlli di sicurezza e SEO. Non inclusi nei pacchetti: potete scegliere se aggiungerli e potete disdirli in qualsiasi momento."
  },
  "57ba61b182ebbef9": {
   "en": " / month",
@@ -5474,5 +5466,9 @@
  "5712dc382e29cee2": {
   "en": "No, and nobody can promise that. We fix the weak spots we find and tell you what to keep an eye on. With a maintenance plan, we keep your website up to date after the audit.",
   "t": "No, e nessuno può prometterlo. Correggiamo i punti deboli che troviamo e Le indichiamo a cosa prestare attenzione. Con un piano di manutenzione, manteniamo aggiornato il Suo sito web anche dopo l’audit."
+ },
+ "46c934286cc6513f": {
+  "en": "Updates, security and SEO checks. Not included in the packages: you choose whether to add it, and you can cancel any month.",
+  "t": "Aggiornamenti, controlli di sicurezza e SEO. Non inclusi nei pacchetti: potete scegliere se aggiungerli e potete disdirli in qualsiasi momento."
  }
 }
