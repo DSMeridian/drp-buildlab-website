@@ -350,7 +350,8 @@ $$('form[data-newsletter]').forEach(f => f.addEventListener('submit', e => {
   fetch('/api/rates').then(r => r.json()).then(d => {
     const rate = d && d.rates && d.rates[cur]; if (!rate) return;
     const fmt = new Intl.NumberFormat(document.documentElement.lang, { style: 'currency', currency: cur, maximumFractionDigits: 0 });
-    els.forEach(el => { el.textContent = fmt.format(Math.round(+el.dataset.eur * rate)); el.title = '€' + el.dataset.eur; });
+    /* "under €200" (data-cap) rounds up, so the converted ceiling is never lower than the euro one */
+    els.forEach(el => { const v = +el.dataset.eur * rate; el.textContent = fmt.format('cap' in el.dataset ? Math.ceil(v) : Math.round(v)); el.title = '€' + el.dataset.eur; });
     /* dropdown options cannot hold a .money element, so their text is converted in place */
     opts.forEach(o => { o.textContent = o.textContent.replace(/€\s?(499|29)/g, (m, n) => fmt.format(Math.round(+n * rate))); });
   }).catch(() => {});
