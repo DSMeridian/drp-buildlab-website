@@ -19,6 +19,7 @@
     { "id": "webshop-uitgebreid", "categorie": "Website bouw & redesign", "naam": "Webshop (Uitgebreid)", "type": "basis", "eenheid": "project", "prijs": 1499.00, "omschrijving": "Uitgebreid winkelwagen- en afrekenproces, weekpakketten/abonnementslogica. Richtprijs — op maat, bevestigd in offerte." },
     { "id": "noodreparatie", "categorie": "Website bouw & redesign", "naam": "Noodreparatie website", "type": "interventie", "eenheid": "interventie", "prijs": 99.00, "omschrijving": "Dringende herstelling van een acuut probleem op een live website (24-48u)." },
     { "id": "audit", "categorie": "Website bouw & redesign", "naam": "Website audit & optimalisatie", "type": "module", "eenheid": "project", "prijs": 199.00, "omschrijving": "Doorlichting van structuur, snelheid, mobielvriendelijkheid en vindbaarheid." },
+    { "id": "it-cybersecurity", "categorie": "IT & cybersecurity", "naam": "IT- & cybersecurity-audit met herstel", "type": "module", "eenheid": "project", "prijs_max": 200.00, "omschrijving": "Controle van website, e-mail en accounts op zwakke plekken, inclusief herstel en verslag. Altijd onder €200; meerwerk enkel na een schriftelijke offerte." },
     { "id": "content-uitbreiding", "categorie": "Website bouw & redesign", "naam": "Content-uitbreiding bestaande website", "type": "module", "eenheid": "project", "prijs": 299.00, "omschrijving": "Extra teksten/informatie toevoegen, met behoud van bestaande look-and-feel." },
     { "id": "productmigratie", "categorie": "Website bouw & redesign", "naam": "Productmigratie & herstructurering", "type": "module", "eenheid": "project", "prijs": 299.00, "omschrijving": "Overzetting van bestaande producten naar een nieuwe omgeving met heldere categorie-indeling." },
     { "id": "contactform-herstel", "categorie": "Website bouw & redesign", "naam": "Contactformulier herstel & beveiliging", "type": "interventie", "eenheid": "interventie", "prijs": 89.00, "omschrijving": "Herstel van een contactformulier plus bescherming tegen spam/bots." },
@@ -70,7 +71,7 @@
   },
 
   "metadata": {
-    "versie": "2026-09-17",
+    "versie": "2026-12-16",
     "opmerking": "Eén bron van waarheid voor alle prijs-gerelateerde tools (AI-offertegenerator, chatagent, interne documenten). Bij prijswijzigingen: enkel dit bestand aanpassen."
   }
 }

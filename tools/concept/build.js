@@ -173,6 +173,17 @@ const SERVICES = [
     faq: [['Am I tied to a contract?', 'No. You can cancel the monthly plan any month, and the website always stays yours.'], ['Do you maintain websites you did not build?', 'Yes. Hermosa Antwerp is an example: we are their IT maintenance partner for a Shopify store we did not build.']]
   },
   {
+    slug: 'it-cybersecurity', name: 'IT & cybersecurity', em: 'IT & <em>cybersecurity</em>', from: 'under €200',
+    short: 'We check your website, email and accounts for weak spots, and we fix what we find. One price for the audit and the fixes.',
+    intro: 'Break-ins often start with something small: an outdated plugin, a weak password, an email address that anyone can imitate. We check your setup, explain what we find in plain words, and fix it.',
+    incl: ['Your website: software, plugins and known weak spots', 'Your email: protection against forged messages (SPF, DKIM, DMARC)', 'Your accounts: passwords, two-step login and who has access', 'Your SSL certificate: valid and set up correctly', 'Fixes for the weak spots we find', 'A clear report of what we found and what we changed'],
+    inclSub: 'The audit and the fixes together cost <strong style="color:var(--ink)">under €200</strong>. If something needs more work than that, you get a written quote first, and you decide.',
+    opts: [['it-cybersecurity', 'IT and cybersecurity audit, with fixes', 'A check of your website, email and accounts, the fixes, and a report.'], ['noodreparatie', 'Emergency repair', 'Urgent repair of a problem on a live website, within 24 to 48 hours.'], ['contactform-herstel', 'Contact form repair', 'A working contact form, protected against spam and bots.'], ['hosting-advies', 'Hosting advice and move', 'An analysis of your hosting and help moving it.']],
+    caseSlug: null, cta: 'Request a security audit',
+    band: ['Find the weak spots <em>before someone else does.</em>', 'Tell us which website, email and accounts you use. We’ll call you to agree on what we check.'],
+    faq: [['What does an IT and cybersecurity audit cost?', 'The audit and the fixes together cost under €200, excluding VAT. If something needs more work, such as a move to new hosting or rebuilding part of a website, you get a written quote first. Nothing extra is done without your approval.'], ['Do you check websites you did not build?', 'Yes. We only check websites, domains and accounts that are yours, and we need temporary access to them. You can withdraw that access as soon as the work is done.'], ['Does an audit guarantee that we will never be hacked?', 'No, and nobody can promise that. We fix the weak spots we find and tell you what to keep an eye on. With a maintenance plan, we keep your website up to date after the audit.']]
+  },
+  {
     slug: 'uitbreidingen', name: 'Growth add-ons', em: 'Growth <em>add-ons</em>', from: 'On demand',
     short: 'SEO, multilingual sites, payments, invoicing and booking integrations, Google reviews and custom calculators.',
     intro: 'Add-ons make an existing website do more: get found, sell in more languages, save you admin. Order them with a new website or add them to the one you have.',
@@ -190,21 +201,24 @@ const caseBy = k => CASES.find(c => c.slug === k);
 /* prices come from the same catalogue the chat assistant reads */
 const CAT = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'pricing-catalog.json'), 'utf8'));
 const PRICE = {};
-for (const d of CAT.diensten) PRICE[d.id] = { p: d.prijs, u: d.eenheid };
+for (const d of CAT.diensten) PRICE[d.id] = { p: d.prijs, max: d.prijs_max, u: d.eenheid };
 for (const d of CAT.onderhoud) PRICE[d.id] = { p: d.prijs, u: d.eenheid };
 const UNIT = { 'per pagina': ' / page', 'per maand': ' / month', 'per jaar': ' / year', integratie: ' / integration' };
-/* Only the one-pager and the monthly maintenance plan are priced publicly;
-   everything else is quoted on demand. */
-const PUBLIC_PRICES = ['onepager', 'onderhoud-maandelijks'];
-const priceOf = id => { const x = PRICE[id]; if (!x) throw new Error('No price for ' + id); return PUBLIC_PRICES.includes(id) ? eur(x.p) + (UNIT[x.u] || '') : 'On demand'; };
+/* Only the one-pager, the monthly maintenance plan and the IT & cybersecurity
+   audit are priced publicly; everything else is quoted on demand. The audit
+   has a ceiling ("prijs_max", under €200) instead of a fixed price. Every
+   amount shown must also be in EUR_PUBLIC (localize.js) and in the price
+   converter (site.js), or it stays in euro in the other currencies. */
+const PUBLIC_PRICES = ['onepager', 'onderhoud-maandelijks', 'it-cybersecurity'];
+const priceOf = id => { const x = PRICE[id]; if (!x) throw new Error('No price for ' + id); if (PUBLIC_PRICES.includes(id) && x.max) return 'Under ' + eur(x.max); return PUBLIC_PRICES.includes(id) ? eur(x.p) + (UNIT[x.u] || '') : 'On demand'; };
 
 const OTHER = { href: '/contact/', name: 'Other services', short: 'Logo design, photography, Google Ads, hosting moves, integrations and whatever else your site needs. Just ask.', from: 'On demand' };
 /* Tinrate Concierge, which we sell as an official Tinrate reseller (since
    18 Nov 2026). Its page /tinrate/ has the order form; the home page features
    it under "Who we work with", and the services lists and the footer link to
    it. "Concierge" is a word in Dutch and French, so the product name always
-   carries translate="no". No Tinrate prices: the site shows only the €499
-   one-pager and the €29 plan (PUBLIC_PRICES). Tinrate bills the client. */
+   carries translate="no". No Tinrate prices: the site shows only our own
+   public prices (PUBLIC_PRICES). Tinrate bills the client. */
 const TC = N('Concierge'), TTC = N('Tinrate Concierge');
 const TINRATE = { href: '/tinrate/', name: TTC, short: 'An AI assistant on your website that answers visitors in seconds and turns conversations into leads. We are an official Tinrate reseller.', from: 'Free 14-day trial' };
 const svcRow = s => `<li><a href="${B}${s.href || `/diensten/${s.slug}/`}"><h3>${s.name}</h3><p>${s.short}</p><span class="price"><span>${s.from}</span></span></a></li>`;
@@ -316,10 +330,10 @@ ${nav === 'contact' ? '' : `<a class="stick-cta" id="stickCta" href="${B}/contac
 `;
 }
 
-const ctaBand = (h = 'Let’s build <em>your website.</em>', sub = 'Tell us about your business. We’ll call you with a free demo of your new website, with no obligation.') => `
+const ctaBand = (h = 'Let’s build <em>your website.</em>', sub = 'Tell us about your business. We’ll call you with a free demo of your new website, with no obligation.', btn = 'Request your free demo website') => `
 <section class="sec blue tight"><div class="wrap cta-band">
   <div><h2 class="h2 cta">${h}</h2><p class="lede" style="color:#fff;margin-top:20px">${sub}</p></div>
-  <a class="btn dark" href="${B}/contact/">Request your free demo website ${arr}</a>
+  <a class="btn dark" href="${B}/contact/">${btn} ${arr}</a>
 </div></section>`;
 
 function caseMedia(c, { tile = false } = {}) {
@@ -719,8 +733,8 @@ pages['blog/offers'] = page({
 });
 
 pages['diensten'] = page({
-  title: 'Services | DRP BuildLab', desc: 'Custom websites, webshops and Shopify, redesigns, maintenance plans and add-ons, with prices shown up front.', nav: 'services',
-  body: `${phero({ h1: 'What we <em>build</em>', lede: 'Five services, each with its own page, what is included and a starting price. Every price is confirmed in a written quote.', acts: `<a class="btn" href="${B}/contact/">Request your free demo website ${arr}</a><a class="btn ghost" href="${B}/prijzen/">See all prices</a>` })}
+  title: 'Services | DRP BuildLab', desc: 'Custom websites, webshops and Shopify, redesigns, maintenance plans, IT and cybersecurity audits and add-ons, with prices shown up front.', nav: 'services',
+  body: `${phero({ h1: 'What we <em>build</em>', lede: 'Six services, each with its own page, what is included and a starting price. Every price is confirmed in a written quote.', acts: `<a class="btn" href="${B}/contact/">Request your free demo website ${arr}</a><a class="btn ghost" href="${B}/prijzen/">See all prices</a>` })}
 <section class="sec light"><div class="wrap">
   <ul class="svc">${[...SERVICES, TINRATE, OTHER].map(svcRow).join('')}</ul>
 </div></section>
@@ -735,10 +749,10 @@ SERVICES.forEach(s => {
   const c = s.caseSlug && CASES.find(x => x.slug === s.caseSlug);
   const others = SERVICES.filter(x => x !== s);
   pages['diensten/' + s.slug] = page({
-    title: `${s.name} | Services | DRP BuildLab`, desc: `${s.short} ${s.from.replace('from', 'From')}.`, nav: 'services',
-    body: `${phero({ crumbs: [['Services', '/diensten/'], [s.name]], h1: s.em, lede: s.intro, acts: `<a class="btn" href="${B}/contact/">Request your free demo website ${arr}</a>` })}
+    title: `${s.name} | Services | DRP BuildLab`, desc: `${s.short} ${s.from[0].toUpperCase() + s.from.slice(1)}.`, nav: 'services',
+    body: `${phero({ crumbs: [['Services', '/diensten/'], [s.name]], h1: s.em, lede: s.intro, acts: `<a class="btn" href="${B}/contact/">${s.cta || 'Request your free demo website'} ${arr}</a>` })}
 <section class="sec light"><div class="wrap">
-  <div class="sec-head"><h2 class="h2">What’s <em>included</em></h2><p class="sub">${s.from === 'On demand' ? 'Priced on demand: tell us what you need and we confirm the price in a written quote.' : `Starting at <strong style="color:var(--ink)">${s.from.replace('from ', '')}</strong>. Anything beyond that is priced on demand and confirmed in your quote.`}</p></div>
+  <div class="sec-head"><h2 class="h2">What’s <em>included</em></h2><p class="sub">${s.inclSub ? s.inclSub : s.from === 'On demand' ? 'Priced on demand: tell us what you need and we confirm the price in a written quote.' : `Starting at <strong style="color:var(--ink)">${s.from.replace('from ', '')}</strong>. Anything beyond that is priced on demand and confirmed in your quote.`}</p></div>
   <ul class="incl">${s.incl.map(t => `<li>${t}</li>`).join('')}</ul>
 </div></section>
 <section class="sec fog"><div class="wrap">
@@ -754,7 +768,7 @@ ${c ? `<section class="sec"><div class="wrap"><div class="cases">${caseRow(c, fa
   <h2 class="h3" style="margin-bottom:24px">Other services</h2>
   <ul class="svc">${[...others, TINRATE, OTHER].map(svcRow).join('')}</ul>
 </div></section>
-${ctaBand()}`
+${ctaBand(...(s.band || []), ...(s.band && s.cta ? [s.cta] : []))}`
   });
 });
 
@@ -832,8 +846,8 @@ ${ctaBand()}`
 });
 
 pages['prijzen'] = page({
-  title: 'Pricing | DRP BuildLab', desc: 'A one-page website from €499, everything else on demand. Optional maintenance plan at €29 a month.', nav: 'pricing',
-  body: `${phero({ h1: 'Fair prices, <em>no surprises</em>', lede: 'A one-page website with contact form from €499. Everything else is priced on demand, in a quote made to measure. Maintenance is optional at €29 a month.', acts: `<a class="btn" href="${B}/contact/">Request your free demo website ${arr}</a>` })}
+  title: 'Pricing | DRP BuildLab', desc: 'A one-page website from €499, an IT and cybersecurity audit with fixes for under €200, optional maintenance at €29 a month. Everything else on demand.', nav: 'pricing',
+  body: `${phero({ h1: 'Fair prices, <em>no surprises</em>', lede: 'A one-page website with contact form from €499. An IT and cybersecurity audit, fixes included, for under €200. Maintenance is optional at €29 a month. Everything else is priced on demand, in a quote made to measure.', acts: `<a class="btn" href="${B}/contact/">Request your free demo website ${arr}</a>` })}
 <section class="sec fog"><div class="wrap">
   <div class="plans">
     <div class="plan rv"><p class="for">For new and small businesses</p><h2>Starter package</h2><p class="amount">€499<small>one-off</small></p><p class="note">A one-page website with a contact form, made for your business. For businesses that have just started, or want their current site turned into a modern, professional one.</p>
@@ -844,6 +858,7 @@ pages['prijzen'] = page({
       <a class="btn" href="${B}/contact/">Request a quote ${arr}</a></div>
   </div>
   <div class="care rv"><div><h2>Maintenance plan, optional</h2><p>Updates, backups, security and SEO checks. Not included in the packages: you choose whether to add it, and you can cancel any month.</p></div><p class="amt">€29<small> / month</small></p></div>
+  <div class="care dark rv"><div><h2>IT and cybersecurity audit</h2><p>We check your website, email and accounts for weak spots, and we fix what we find. If something needs more work, you get a written quote first. <a href="${B}/diensten/it-cybersecurity/">See what is included</a></p></div><p class="amt cap">under €200</p></div>
 </div></section>
 <section class="sec light"><div class="wrap">
   <div class="sec-head"><h2 class="h2">Extra <em>services</em></h2><p class="sub">Order them separately or with your website. Each is priced on demand and confirmed in your quote.</p></div>
@@ -856,7 +871,7 @@ pages['prijzen'] = page({
 <section class="sec light" style="padding-top:0"><div class="wrap">
   <div class="sec-head"><h2 class="h2">Questions about <em>price</em></h2><p class="sub">The answers to what clients ask most.</p></div>
   ${faqBlock([
-    ['What does a website from DRP BuildLab cost?', 'Every website is made to measure, so the price depends on the work that goes into it. For new businesses, or those updating an existing site, our starter package begins at €499. Everything else is priced on demand, in a quote made to measure. Maintenance is optional: €29 a month.'],
+    ['What does a website from DRP BuildLab cost?', 'Every website is made to measure, so the price depends on the work that goes into it. For new businesses, or those updating an existing site, our starter package begins at €499. An IT and cybersecurity audit, fixes included, costs under €200. Everything else is priced on demand, in a quote made to measure. Maintenance is optional: €29 a month.'],
     ['Who is the €499 starter package for?', 'For business owners who have just started without a website, or who want their existing website turned into a modern, professional one.'],
     ['What does maintenance cost?', 'Maintenance is optional and costs €29 a month. For that we keep your website safe, fast and optimised for search. You are not tied in: you can cancel any month, and the website always stays yours.'],
     ['How quickly will my website be online?', 'As soon as we have your texts, photos and logo, we can move fast. At the start we agree on a delivery date that fits your project, and we keep to it. Along the way you get a preview to approve, so you are never left waiting.'],
@@ -905,7 +920,7 @@ pages['contact'] = page({
         <input type="radio" name="dienst" id="q-s2" value="Website met meerdere pagina’s" data-slug="custom" data-kind="site"><label for="q-s2"><b>A website with several pages</b><small>Made to measure</small></label>
         <input type="radio" name="dienst" id="q-s3" value="Webshop" data-slug="webshop" data-kind="shop"><label for="q-s3"><b>A webshop</b><small>Sell online</small></label>
         <input type="radio" name="dienst" id="q-s4" value="Een bestaande website bijwerken" data-slug="update" data-kind="redo"><label for="q-s4"><b>A new look for my website</b><small>Redesign or refresh</small></label>
-        <input type="radio" name="dienst" id="q-s5" value="Alleen extra diensten (logo, SEO, …)" data-slug="extras" data-kind="extra"><label for="q-s5"><b>Extra services only</b><small>Logo, SEO, Google Ads…</small></label>
+        <input type="radio" name="dienst" id="q-s5" value="Alleen extra diensten (logo, SEO, …)" data-slug="extras" data-kind="extra"><label for="q-s5"><b>Extra services only</b><small>Cybersecurity, logo, SEO…</small></label>
         <input type="radio" name="dienst" id="q-s6" value="Dat weet ik nog niet" data-slug="undecided" data-kind="unsure"><label for="q-s6"><b>I’m not sure yet</b><small>We’ll help you choose</small></label>
       </div>
     </fieldset>
@@ -948,6 +963,7 @@ pages['contact'] = page({
         <input type="checkbox" id="q-x4" value="Fotografie"><label for="q-x4">Photography</label>
         <input type="checkbox" id="q-x5" value="Koppelingen (boekhouding, reservaties…)"><label for="q-x5">Integrations</label>
         <input type="checkbox" id="q-x6" value="Onderhoudsabonnement"><label for="q-x6">Maintenance plan</label>
+        <input type="checkbox" id="q-x7" value="IT- en cybersecurity-audit met herstel"><label for="q-x7">IT and cybersecurity audit</label>
       </div>
       <div class="fld wz-opt" data-for="unsure"><label for="q-about">Tell us a little about your business <small>(optional)</small></label><textarea id="q-about" rows="4" maxlength="2000"></textarea></div>
     </fieldset>

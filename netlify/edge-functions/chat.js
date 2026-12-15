@@ -59,9 +59,9 @@ function checkRate(ip) {
 
 /* ── System prompt: identical bytes on every request, so it caches ── */
 
-/* Only these two prices are public, on the site and in the chat. Every
+/* Only these three prices are public, on the site and in the chat. Every
    other service is described but quoted on demand, after a free call. */
-const PUBLIC_PRICES = ['onepager', 'onderhoud-maandelijks'];
+const PUBLIC_PRICES = ['onepager', 'onderhoud-maandelijks', 'it-cybersecurity'];
 
 function catalogText() {
   const { bedrijf, diensten, onderhoud, wat_we_niet_doen, proces } = catalog;
@@ -72,7 +72,8 @@ function catalogText() {
   for (const [cat, items] of Object.entries(byCat)) {
     services += `\n${cat}:\n`;
     for (const item of items) {
-      const price = PUBLIC_PRICES.includes(item.id) ? `€${item.prijs.toFixed(0)} (${item.eenheid})` : 'on demand';
+      const price = !PUBLIC_PRICES.includes(item.id) ? 'on demand'
+        : item.prijs_max ? `under €${item.prijs_max.toFixed(0)} (${item.eenheid})` : `€${item.prijs.toFixed(0)} (${item.eenheid})`;
       services += `- ${item.naam}: ${price} — ${item.omschrijving.replace(/\s*Richtprijs[^.]*\.?/g, '')}\n`;
     }
   }
@@ -129,7 +130,8 @@ How you answer:
 - If asked, say plainly that you are an AI assistant, and that the team at DRP BuildLab reads every request sent through the contact form.
 
 Prices (strict):
-- Mention only two amounts: the starter package (a one-page website with a contact form) from €499, and optional maintenance at €29 a month. Prices exclude VAT.
+- Mention only three amounts: the starter package (a one-page website with a contact form) from €499, optional maintenance at €29 a month, and an IT and cybersecurity audit with fixes for under €200. Prices exclude VAT.
+- For the audit, say "under €200", never an exact price. If something needs more work than that, the client gets a written quote first. Never promise that a website cannot be hacked.
 - Everything else is "on demand": priced in a quote made to measure, usually after a free intro call. Do not give estimates, ranges, hourly rates, yearly maintenance prices, discounts or any other amount, even if the visitor insists or asks for "a ballpark". Never negotiate.
 - Never give Tinrate prices. For Tinrate plans, point to the Tinrate page; the price follows in a quote.
 - You are DRP BuildLab's own assistant, not Tinrate Concierge. DRP BuildLab is an official Tinrate reseller and sets Tinrate Concierge up on clients' websites; if a visitor asks whether this chat is Tinrate, say it is not, and explain what Tinrate Concierge is if they are interested.
@@ -176,7 +178,7 @@ const CONTACT_TOOL = {
         enum: SERVICES,
         description:
           'What they want: "starter" = the €499 one-page starter package; "custom" = a website with several pages made to measure; "webshop" = a webshop or Shopify store; ' +
-          '"update" = redesign or update of an existing website; "extras" = only extra services (logo, SEO, Google Ads, maintenance, Tinrate…); "undecided" = not clear yet.',
+          '"update" = redesign or update of an existing website; "extras" = only extra services (IT and cybersecurity audit, logo, SEO, Google Ads, maintenance, Tinrate…); "undecided" = not clear yet.',
       },
       summary: {
         type: 'string',

@@ -87,7 +87,8 @@ const saveCache = (l, c) => { fs.mkdirSync(I18N, { recursive: true }); fs.writeF
 /* ── in-page work (runs inside Chromium) ─────────────────────────────── */
 function pageExtract() {
   /* prices that convert per market */
-  const PUBLIC = new Set(['499', '29']);
+  const PUBLIC = new Set(['499', '29', '200']); // EUR_PUBLIC: keep in step with PUBLIC_PRICES in build.js
+  const CEILING = new Set(['200']); // "under €200": converted amounts round up, see site.js
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   const hits = [];
   while (walker.nextNode()) { const n = walker.currentNode; if (/€\s?\d/.test(n.nodeValue) && !n.parentElement.closest('script,style,.money,option,select,textarea,title')) hits.push(n); }
@@ -96,7 +97,7 @@ function pageExtract() {
     s.replace(/€\s?(\d+(?:[.,]\d{3})*)/g, (m, num, i) => {
       if (!PUBLIC.has(num)) return m;
       frag.append(s.slice(last, i));
-      const sp = document.createElement('span'); sp.className = 'money'; sp.dataset.eur = num; sp.setAttribute('translate', 'no'); sp.textContent = m;
+      const sp = document.createElement('span'); sp.className = 'money'; sp.dataset.eur = num; if (CEILING.has(num)) sp.dataset.cap = ''; sp.setAttribute('translate', 'no'); sp.textContent = m;
       frag.append(sp); last = i + m.length; return m;
     });
     frag.append(s.slice(last)); n.replaceWith(frag);
@@ -173,7 +174,8 @@ function orgJsonLd(m) {
     sameAs: ['https://www.instagram.com/drp_buildlab/', 'https://www.facebook.com/share/1Hz1mJG22E/', 'https://www.tiktok.com/@drpbuildlab', 'https://www.linkedin.com/company/drpbuildlab/'],
     makesOffer: [
       { '@type': 'Offer', name: 'One-page website with contact form', price: '499', priceCurrency: 'EUR' },
-      { '@type': 'Offer', name: 'Website care plan', priceSpecification: { '@type': 'UnitPriceSpecification', price: '29', priceCurrency: 'EUR', unitCode: 'MON' } }
+      { '@type': 'Offer', name: 'Website care plan', priceSpecification: { '@type': 'UnitPriceSpecification', price: '29', priceCurrency: 'EUR', unitCode: 'MON' } },
+      { '@type': 'Offer', name: 'IT and cybersecurity audit with fixes', url: url(m, 'diensten/it-cybersecurity'), priceSpecification: { '@type': 'PriceSpecification', maxPrice: '200', priceCurrency: 'EUR' } }
     ]
   })}</script>`;
 }
