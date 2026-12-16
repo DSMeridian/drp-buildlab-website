@@ -5339,9 +5339,9 @@
   "en": "We check your website, email and accounts for weak spots, and we fix what we find. One price for the audit and the fixes.",
   "t": "Verificamos os pontos fracos do seu site, do seu e-mail e das suas contas e corrigimos o que encontramos. Um único preço para a auditoria e as correções."
  },
- "2508d6b2cb6b5d88": {
-  "en": "under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>",
-  "t": "menos de <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>"
+ "73b3883e8fddd1f8": {
+  "en": "for <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>",
+  "t": "por <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>"
  },
  "8baa7180674f5165": {
   "en": "Cybersecurity, logo, SEO…",
@@ -5371,9 +5371,9 @@
   "en": "Request a security audit <span class=\"arr\" aria-hidden=\"true\">→</span>",
   "t": "Solicitar uma auditoria de segurança <span class=\"arr\" aria-hidden=\"true\">→</span>"
  },
- "7603beaac84e9b3f": {
-  "en": "The audit and the fixes together cost <strong style=\"color:var(--ink)\">under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span></strong>. If something needs more work than that, you get a written quote first, and you decide.",
-  "t": "A auditoria e as correções custam, juntas, <strong style=\"color:var(--ink)\">menos de <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span></strong>. Se algo exigir mais trabalho, você recebe primeiro um orçamento por escrito e decide."
+ "f1410ceaf9b813c7": {
+  "en": "The audit and the fixes together cost <strong style=\"color:var(--ink)\"><span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span></strong>. If something needs more work, you get a written quote first, and you decide.",
+  "t": "A auditoria e as correções custam, juntas, <strong style=\"color:var(--ink)\"><span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span></strong>. Se algo exigir mais trabalho, você recebe primeiro um orçamento por escrito e decide."
  },
  "02f172b0dd21dfc5": {
   "en": "Your website: software, plugins and known weak spots",
@@ -5403,17 +5403,13 @@
   "en": "A check of your website, email and accounts, the fixes, and a report.",
   "t": "Uma verificação do seu site, do seu e-mail e das suas contas, as correções e um relatório."
  },
- "3b38bb84ef9ee2bf": {
-  "en": "Under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>",
-  "t": "Menos de <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>"
- },
  "f5d69bd802e784bf": {
   "en": "What does an IT and cybersecurity audit cost?",
   "t": "Quanto custa uma auditoria de TI e cibersegurança?"
  },
- "cdfb077b38136351": {
-  "en": "The audit and the fixes together cost under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>, excluding VAT. If something needs more work, such as a move to new hosting or rebuilding part of a website, you get a written quote first. Nothing extra is done without your approval.",
-  "t": "A auditoria e as correções custam, juntas, menos de <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>, sem impostos. Se algo exigir mais trabalho, como a mudança para uma nova hospedagem ou a reconstrução de parte de um site, você recebe primeiro um orçamento por escrito. Nenhum trabalho adicional é feito sem a sua aprovação."
+ "554f409ddc311c87": {
+  "en": "The audit and the fixes together cost <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>, excluding VAT. If something needs more work, such as a move to new hosting or rebuilding part of a website, you get a written quote first. Nothing extra is done without your approval.",
+  "t": "A auditoria e as correções custam, juntas, <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>, sem impostos. Se algo exigir mais trabalho, como a mudança para uma nova hospedagem ou a reconstrução de parte de um site, você recebe primeiro um orçamento por escrito. Nenhum trabalho adicional é feito sem a sua aprovação."
  },
  "eda1da37e99c6bb3": {
   "en": "Do you check websites you did not build?",
@@ -5439,25 +5435,25 @@
   "en": "IT & cybersecurity | Services | DRP BuildLab",
   "t": "TI e cibersegurança | Serviços | DRP BuildLab"
  },
- "906b296346d30649": {
-  "en": "We check your website, email and accounts for weak spots, and we fix what we find. One price for the audit and the fixes. Under €200.",
-  "t": "Verificamos os pontos fracos do seu site, do seu e-mail e das suas contas e corrigimos o que encontramos. Um único preço para a auditoria e as correções. Menos de €200."
+ "27865fadf5bf78db": {
+  "en": "We check your website, email and accounts for weak spots, and we fix what we find. One price for the audit and the fixes: €199.",
+  "t": "Verificamos os pontos fracos do seu site, do seu e-mail e das suas contas e corrigimos o que encontramos. Um único preço para a auditoria e as correções: €199."
  },
- "28b08baa721d3be2": {
-  "en": "A one-page website with contact form from <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, for under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>. Maintenance is optional at <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month. Everything else is priced on demand, in a quote made to measure.",
-  "t": "Um site de uma página com formulário de contato a partir de <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. Uma auditoria de TI e cibersegurança, com correções incluídas, por menos de <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>. A manutenção é opcional, ao custo de <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> por mês. Todos os demais serviços têm preços definidos mediante solicitação, em um orçamento personalizado."
+ "c4e7f6d4accde6f9": {
+  "en": "A one-page website with contact form from <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, for <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>. Maintenance is optional at <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month. Everything else is priced on demand, in a quote made to measure.",
+  "t": "Um site de uma página com formulário de contato a partir de <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. Uma auditoria de TI e cibersegurança, com correções incluídas, por <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>. A manutenção é opcional, ao custo de <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> por mês. Todos os demais serviços têm preços definidos mediante solicitação, em um orçamento personalizado."
  },
  "fb3244882d960256": {
   "en": "We check your website, email and accounts for weak spots, and we fix what we find. If something needs more work, you get a written quote first. <a href=\"/diensten/it-cybersecurity/\">See what is included</a>",
   "t": "Verificamos os pontos fracos do seu site, do seu e-mail e das suas contas e corrigimos o que encontramos. Se algo exigir mais trabalho, você recebe primeiro um orçamento por escrito. <a href=\"/diensten/it-cybersecurity/\">Veja o que está incluído</a>"
  },
- "334765fd942f54b8": {
-  "en": "Every website is made to measure, so the price depends on the work that goes into it. For new businesses, or those updating an existing site, our starter package begins at <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, costs under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>. Everything else is priced on demand, in a quote made to measure. Maintenance is optional: <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month.",
-  "t": "Cada site é feito sob medida, portanto, o preço depende do trabalho envolvido. Para novas empresas ou para quem deseja atualizar um site já existente, nosso pacote inicial custa a partir de <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. Uma auditoria de TI e cibersegurança, com correções incluídas, custa menos de <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>. Todos os demais serviços têm preços definidos mediante solicitação, por meio de um orçamento personalizado. A manutenção é opcional: <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> por mês."
+ "cafeecbcd58cdefe": {
+  "en": "Every website is made to measure, so the price depends on the work that goes into it. For new businesses, or those updating an existing site, our starter package begins at <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, costs <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>. Everything else is priced on demand, in a quote made to measure. Maintenance is optional: <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month.",
+  "t": "Cada site é feito sob medida, portanto, o preço depende do trabalho envolvido. Para novas empresas ou para quem deseja atualizar um site já existente, nosso pacote inicial custa a partir de <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. Uma auditoria de TI e cibersegurança, com correções incluídas, custa <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>. Todos os demais serviços têm preços definidos mediante solicitação, por meio de um orçamento personalizado. A manutenção é opcional: <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> por mês."
  },
- "ced429ec11ffda0f": {
-  "en": "A one-page website from €499, an IT and cybersecurity audit with fixes for under €200, optional maintenance at €29 a month. Everything else on demand.",
-  "t": "Um site de uma página a partir de €499, uma auditoria de TI e cibersegurança com correções por menos de €200, manutenção opcional por €29 por mês. Todo o restante sob demanda."
+ "00a4ef755145f5ec": {
+  "en": "A one-page website from €499, an IT and cybersecurity audit with fixes for €199, optional maintenance at €29 a month. Everything else on demand.",
+  "t": "Um site de uma página a partir de €499, uma auditoria de TI e cibersegurança com correções por €199, manutenção opcional por €29 por mês. Todo o restante sob demanda."
  },
  "1b70232be7d561be": {
   "en": "Your SSL certificate: valid and set up correctly",

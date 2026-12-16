@@ -5339,9 +5339,9 @@
   "en": "We check your website, email and accounts for weak spots, and we fix what we find. One price for the audit and the fixes.",
   "t": "Kami memeriksa titik lemah pada situs web, email, dan akun Anda, lalu memperbaiki apa yang kami temukan. Satu harga untuk audit dan perbaikannya."
  },
- "2508d6b2cb6b5d88": {
-  "en": "under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>",
-  "t": "di bawah <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>"
+ "73b3883e8fddd1f8": {
+  "en": "for <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>",
+  "t": "seharga <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>"
  },
  "8baa7180674f5165": {
   "en": "Cybersecurity, logo, SEO…",
@@ -5371,9 +5371,9 @@
   "en": "Request a security audit <span class=\"arr\" aria-hidden=\"true\">→</span>",
   "t": "Minta audit keamanan <span class=\"arr\" aria-hidden=\"true\">→</span>"
  },
- "7603beaac84e9b3f": {
-  "en": "The audit and the fixes together cost <strong style=\"color:var(--ink)\">under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span></strong>. If something needs more work than that, you get a written quote first, and you decide.",
-  "t": "Audit dan perbaikannya secara keseluruhan berbiaya <strong style=\"color:var(--ink)\">di bawah <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span></strong>. Jika ada yang membutuhkan pekerjaan lebih banyak, Anda akan menerima penawaran tertulis terlebih dahulu, dan Anda yang memutuskan."
+ "f1410ceaf9b813c7": {
+  "en": "The audit and the fixes together cost <strong style=\"color:var(--ink)\"><span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span></strong>. If something needs more work, you get a written quote first, and you decide.",
+  "t": "Audit dan perbaikannya secara keseluruhan berbiaya <strong style=\"color:var(--ink)\"><span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span></strong>. Jika ada yang membutuhkan pekerjaan lebih banyak, Anda akan menerima penawaran tertulis terlebih dahulu, dan Anda yang memutuskan."
  },
  "02f172b0dd21dfc5": {
   "en": "Your website: software, plugins and known weak spots",
@@ -5403,17 +5403,13 @@
   "en": "A check of your website, email and accounts, the fixes, and a report.",
   "t": "Pemeriksaan situs web, email, dan akun Anda, perbaikannya, serta laporan."
  },
- "3b38bb84ef9ee2bf": {
-  "en": "Under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>",
-  "t": "Di bawah <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>"
- },
  "f5d69bd802e784bf": {
   "en": "What does an IT and cybersecurity audit cost?",
   "t": "Berapa biaya audit TI dan keamanan siber?"
  },
- "cdfb077b38136351": {
-  "en": "The audit and the fixes together cost under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>, excluding VAT. If something needs more work, such as a move to new hosting or rebuilding part of a website, you get a written quote first. Nothing extra is done without your approval.",
-  "t": "Audit dan perbaikannya secara keseluruhan berbiaya di bawah <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>, belum termasuk PPN. Jika ada yang membutuhkan pekerjaan lebih banyak, misalnya pindah ke hosting baru atau membangun ulang sebagian situs web, Anda akan menerima penawaran tertulis terlebih dahulu. Tidak ada pekerjaan tambahan tanpa persetujuan Anda."
+ "554f409ddc311c87": {
+  "en": "The audit and the fixes together cost <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>, excluding VAT. If something needs more work, such as a move to new hosting or rebuilding part of a website, you get a written quote first. Nothing extra is done without your approval.",
+  "t": "Audit dan perbaikannya secara keseluruhan berbiaya <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>, belum termasuk PPN. Jika ada yang membutuhkan pekerjaan lebih banyak, misalnya pindah ke hosting baru atau membangun ulang sebagian situs web, Anda akan menerima penawaran tertulis terlebih dahulu. Tidak ada pekerjaan tambahan tanpa persetujuan Anda."
  },
  "eda1da37e99c6bb3": {
   "en": "Do you check websites you did not build?",
@@ -5439,25 +5435,25 @@
   "en": "IT & cybersecurity | Services | DRP BuildLab",
   "t": "TI & keamanan siber | Layanan | DRP BuildLab"
  },
- "906b296346d30649": {
-  "en": "We check your website, email and accounts for weak spots, and we fix what we find. One price for the audit and the fixes. Under €200.",
-  "t": "Kami memeriksa titik lemah pada situs web, email, dan akun Anda, lalu memperbaiki apa yang kami temukan. Satu harga untuk audit dan perbaikannya. Di bawah €200."
+ "27865fadf5bf78db": {
+  "en": "We check your website, email and accounts for weak spots, and we fix what we find. One price for the audit and the fixes: €199.",
+  "t": "Kami memeriksa titik lemah pada situs web, email, dan akun Anda, lalu memperbaiki apa yang kami temukan. Satu harga untuk audit dan perbaikannya: €199."
  },
- "28b08baa721d3be2": {
-  "en": "A one-page website with contact form from <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, for under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>. Maintenance is optional at <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month. Everything else is priced on demand, in a quote made to measure.",
-  "t": "Situs web satu halaman dengan formulir kontak mulai dari <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. Audit TI dan keamanan siber, termasuk perbaikannya, di bawah <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>. Layanan pemeliharaan bersifat opsional dengan biaya <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> per bulan. Harga untuk layanan lainnya ditentukan berdasarkan permintaan, melalui penawaran harga yang disesuaikan dengan kebutuhan Anda."
+ "c4e7f6d4accde6f9": {
+  "en": "A one-page website with contact form from <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, for <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>. Maintenance is optional at <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month. Everything else is priced on demand, in a quote made to measure.",
+  "t": "Situs web satu halaman dengan formulir kontak mulai dari <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. Audit TI dan keamanan siber, termasuk perbaikannya, seharga <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>. Layanan pemeliharaan bersifat opsional dengan biaya <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> per bulan. Harga untuk layanan lainnya ditentukan berdasarkan permintaan, melalui penawaran harga yang disesuaikan dengan kebutuhan Anda."
  },
  "fb3244882d960256": {
   "en": "We check your website, email and accounts for weak spots, and we fix what we find. If something needs more work, you get a written quote first. <a href=\"/diensten/it-cybersecurity/\">See what is included</a>",
   "t": "Kami memeriksa titik lemah pada situs web, email, dan akun Anda, lalu memperbaiki apa yang kami temukan. Jika ada yang membutuhkan pekerjaan lebih banyak, Anda akan menerima penawaran tertulis terlebih dahulu. <a href=\"/diensten/it-cybersecurity/\">Lihat apa saja yang termasuk</a>"
  },
- "334765fd942f54b8": {
-  "en": "Every website is made to measure, so the price depends on the work that goes into it. For new businesses, or those updating an existing site, our starter package begins at <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, costs under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>. Everything else is priced on demand, in a quote made to measure. Maintenance is optional: <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month.",
-  "t": "Setiap situs web dibuat sesuai kebutuhan, sehingga harganya bergantung pada volume pekerjaan yang diperlukan. Bagi bisnis baru, atau yang ingin memperbarui situs yang sudah ada, paket awal kami mulai dari <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. Audit TI dan keamanan siber, termasuk perbaikannya, berbiaya di bawah <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>. Untuk layanan lainnya, harga ditentukan berdasarkan permintaan, melalui penawaran harga yang disesuaikan dengan kebutuhan. Layanan pemeliharaan bersifat opsional: <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> per bulan."
+ "cafeecbcd58cdefe": {
+  "en": "Every website is made to measure, so the price depends on the work that goes into it. For new businesses, or those updating an existing site, our starter package begins at <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, costs <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>. Everything else is priced on demand, in a quote made to measure. Maintenance is optional: <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month.",
+  "t": "Setiap situs web dibuat sesuai kebutuhan, sehingga harganya bergantung pada volume pekerjaan yang diperlukan. Bagi bisnis baru, atau yang ingin memperbarui situs yang sudah ada, paket awal kami mulai dari <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. Audit TI dan keamanan siber, termasuk perbaikannya, berbiaya <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>. Untuk layanan lainnya, harga ditentukan berdasarkan permintaan, melalui penawaran harga yang disesuaikan dengan kebutuhan. Layanan pemeliharaan bersifat opsional: <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> per bulan."
  },
- "ced429ec11ffda0f": {
-  "en": "A one-page website from €499, an IT and cybersecurity audit with fixes for under €200, optional maintenance at €29 a month. Everything else on demand.",
-  "t": "Situs web satu halaman mulai dari €499, audit TI dan keamanan siber beserta perbaikannya di bawah €200, pemeliharaan opsional seharga €29 per bulan. Layanan lainnya sesuai permintaan."
+ "00a4ef755145f5ec": {
+  "en": "A one-page website from €499, an IT and cybersecurity audit with fixes for €199, optional maintenance at €29 a month. Everything else on demand.",
+  "t": "Situs web satu halaman mulai dari €499, audit TI dan keamanan siber beserta perbaikannya seharga €199, pemeliharaan opsional seharga €29 per bulan. Layanan lainnya sesuai permintaan."
  },
  "1b70232be7d561be": {
   "en": "Your SSL certificate: valid and set up correctly",

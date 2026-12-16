@@ -5339,9 +5339,9 @@
   "en": "We check your website, email and accounts for weak spots, and we fix what we find. One price for the audit and the fixes.",
   "t": "Wij controleren uw website, e-mail en accounts op zwakke plekken en lossen op wat we vinden. Eén prijs voor de audit en het herstel."
  },
- "2508d6b2cb6b5d88": {
-  "en": "under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>",
-  "t": "onder <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>"
+ "73b3883e8fddd1f8": {
+  "en": "for <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>",
+  "t": "voor <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>"
  },
  "8baa7180674f5165": {
   "en": "Cybersecurity, logo, SEO…",
@@ -5371,9 +5371,9 @@
   "en": "Request a security audit <span class=\"arr\" aria-hidden=\"true\">→</span>",
   "t": "Vraag een security-audit aan <span class=\"arr\" aria-hidden=\"true\">→</span>"
  },
- "7603beaac84e9b3f": {
-  "en": "The audit and the fixes together cost <strong style=\"color:var(--ink)\">under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span></strong>. If something needs more work than that, you get a written quote first, and you decide.",
-  "t": "De audit en het herstel kosten samen <strong style=\"color:var(--ink)\">minder dan <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span></strong>. Is er meer werk nodig? Dan krijgt u eerst een schriftelijke offerte en beslist u zelf."
+ "f1410ceaf9b813c7": {
+  "en": "The audit and the fixes together cost <strong style=\"color:var(--ink)\"><span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span></strong>. If something needs more work, you get a written quote first, and you decide.",
+  "t": "De audit en het herstel kosten samen <strong style=\"color:var(--ink)\"><span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span></strong>. Is er meer werk nodig? Dan krijgt u eerst een schriftelijke offerte en beslist u zelf."
  },
  "02f172b0dd21dfc5": {
   "en": "Your website: software, plugins and known weak spots",
@@ -5403,17 +5403,13 @@
   "en": "A check of your website, email and accounts, the fixes, and a report.",
   "t": "Een controle van uw website, e-mail en accounts, het herstel en een verslag."
  },
- "3b38bb84ef9ee2bf": {
-  "en": "Under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>",
-  "t": "Onder <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>"
- },
  "f5d69bd802e784bf": {
   "en": "What does an IT and cybersecurity audit cost?",
   "t": "Wat kost een IT- en cybersecurity-audit?"
  },
- "cdfb077b38136351": {
-  "en": "The audit and the fixes together cost under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>, excluding VAT. If something needs more work, such as a move to new hosting or rebuilding part of a website, you get a written quote first. Nothing extra is done without your approval.",
-  "t": "De audit en het herstel kosten samen minder dan <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>, exclusief btw. Is er meer werk nodig, zoals een verhuizing naar nieuwe hosting of het herbouwen van een deel van een website, dan krijgt u eerst een schriftelijke offerte. Zonder uw akkoord doen wij geen meerwerk."
+ "554f409ddc311c87": {
+  "en": "The audit and the fixes together cost <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>, excluding VAT. If something needs more work, such as a move to new hosting or rebuilding part of a website, you get a written quote first. Nothing extra is done without your approval.",
+  "t": "De audit en het herstel kosten samen <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>, exclusief btw. Is er meer werk nodig, zoals een verhuizing naar nieuwe hosting of het herbouwen van een deel van een website, dan krijgt u eerst een schriftelijke offerte. Zonder uw akkoord doen wij geen meerwerk."
  },
  "eda1da37e99c6bb3": {
   "en": "Do you check websites you did not build?",
@@ -5439,25 +5435,25 @@
   "en": "IT & cybersecurity | Services | DRP BuildLab",
   "t": "IT & cybersecurity | Diensten | DRP BuildLab"
  },
- "906b296346d30649": {
-  "en": "We check your website, email and accounts for weak spots, and we fix what we find. One price for the audit and the fixes. Under €200.",
-  "t": "Wij controleren uw website, e-mail en accounts op zwakke plekken en lossen op wat we vinden. Eén prijs voor de audit en het herstel. Onder € 200."
+ "27865fadf5bf78db": {
+  "en": "We check your website, email and accounts for weak spots, and we fix what we find. One price for the audit and the fixes: €199.",
+  "t": "Wij controleren uw website, e-mail en accounts op zwakke plekken en lossen op wat we vinden. Eén prijs voor de audit en het herstel: € 199."
  },
- "28b08baa721d3be2": {
-  "en": "A one-page website with contact form from <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, for under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>. Maintenance is optional at <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month. Everything else is priced on demand, in a quote made to measure.",
-  "t": "Een website van één pagina met contactformulier vanaf <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. Een IT- en cybersecurity-audit, inclusief herstel, voor minder dan <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>. Onderhoud is optioneel voor <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> per maand. De prijzen voor alle overige diensten worden op aanvraag vastgesteld in een offerte op maat."
+ "c4e7f6d4accde6f9": {
+  "en": "A one-page website with contact form from <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, for <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>. Maintenance is optional at <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month. Everything else is priced on demand, in a quote made to measure.",
+  "t": "Een website van één pagina met contactformulier vanaf <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. Een IT- en cybersecurity-audit, inclusief herstel, voor <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>. Onderhoud is optioneel voor <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> per maand. De prijzen voor alle overige diensten worden op aanvraag vastgesteld in een offerte op maat."
  },
  "fb3244882d960256": {
   "en": "We check your website, email and accounts for weak spots, and we fix what we find. If something needs more work, you get a written quote first. <a href=\"/diensten/it-cybersecurity/\">See what is included</a>",
   "t": "Wij controleren uw website, e-mail en accounts op zwakke plekken en lossen op wat we vinden. Is er meer werk nodig, dan krijgt u eerst een schriftelijke offerte. <a href=\"/diensten/it-cybersecurity/\">Bekijk wat is inbegrepen</a>"
  },
- "334765fd942f54b8": {
-  "en": "Every website is made to measure, so the price depends on the work that goes into it. For new businesses, or those updating an existing site, our starter package begins at <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, costs under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>. Everything else is priced on demand, in a quote made to measure. Maintenance is optional: <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month.",
-  "t": "Elke website wordt op maat gemaakt, dus de prijs is afhankelijk van de hoeveelheid werk die erin wordt gestoken. Voor startende bedrijven of bedrijven die een bestaande website willen vernieuwen, begint ons starterspakket bij <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. Een IT- en cybersecurity-audit, inclusief herstel, kost minder dan <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>. Voor alle overige diensten wordt de prijs op aanvraag vastgesteld in een offerte op maat. Onderhoud is optioneel: <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> per maand."
+ "cafeecbcd58cdefe": {
+  "en": "Every website is made to measure, so the price depends on the work that goes into it. For new businesses, or those updating an existing site, our starter package begins at <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, costs <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>. Everything else is priced on demand, in a quote made to measure. Maintenance is optional: <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month.",
+  "t": "Elke website wordt op maat gemaakt, dus de prijs is afhankelijk van de hoeveelheid werk die erin wordt gestoken. Voor startende bedrijven of bedrijven die een bestaande website willen vernieuwen, begint ons starterspakket bij <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. Een IT- en cybersecurity-audit, inclusief herstel, kost <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>. Voor alle overige diensten wordt de prijs op aanvraag vastgesteld in een offerte op maat. Onderhoud is optioneel: <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> per maand."
  },
- "ced429ec11ffda0f": {
-  "en": "A one-page website from €499, an IT and cybersecurity audit with fixes for under €200, optional maintenance at €29 a month. Everything else on demand.",
-  "t": "Een website van één pagina vanaf € 499, een IT- en cybersecurity-audit met herstel voor minder dan € 200, optioneel onderhoud voor € 29 per maand. Al het overige op aanvraag."
+ "00a4ef755145f5ec": {
+  "en": "A one-page website from €499, an IT and cybersecurity audit with fixes for €199, optional maintenance at €29 a month. Everything else on demand.",
+  "t": "Een website van één pagina vanaf € 499, een IT- en cybersecurity-audit met herstel voor € 199, optioneel onderhoud voor € 29 per maand. Al het overige op aanvraag."
  },
  "1b70232be7d561be": {
   "en": "Your SSL certificate: valid and set up correctly",

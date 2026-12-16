@@ -5339,9 +5339,9 @@
   "en": "We check your website, email and accounts for weak spots, and we fix what we find. One price for the audit and the fixes.",
   "t": "نفحص موقعك الإلكتروني وبريدك الإلكتروني وحساباتك بحثًا عن نقاط الضعف، ونصلح ما نجده. سعر واحد للفحص والإصلاح."
  },
- "2508d6b2cb6b5d88": {
-  "en": "under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>",
-  "t": "أقل من <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>"
+ "73b3883e8fddd1f8": {
+  "en": "for <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>",
+  "t": "مقابل <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>"
  },
  "8baa7180674f5165": {
   "en": "Cybersecurity, logo, SEO…",
@@ -5371,9 +5371,9 @@
   "en": "Request a security audit <span class=\"arr\" aria-hidden=\"true\">→</span>",
   "t": "اطلب تدقيقًا أمنيًا <span class=\"arr\" aria-hidden=\"true\">→</span>"
  },
- "7603beaac84e9b3f": {
-  "en": "The audit and the fixes together cost <strong style=\"color:var(--ink)\">under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span></strong>. If something needs more work than that, you get a written quote first, and you decide.",
-  "t": "تبلغ تكلفة التدقيق والإصلاح معًا <strong style=\"color:var(--ink)\">أقل من <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span></strong>. وإذا تطلّب الأمر عملًا أكثر من ذلك، فستتلقى أولًا عرض أسعار مكتوبًا، والقرار لك."
+ "f1410ceaf9b813c7": {
+  "en": "The audit and the fixes together cost <strong style=\"color:var(--ink)\"><span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span></strong>. If something needs more work, you get a written quote first, and you decide.",
+  "t": "تبلغ تكلفة التدقيق والإصلاح معًا <strong style=\"color:var(--ink)\"><span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span></strong>. وإذا تطلّب الأمر عملًا إضافيًا، فستتلقى أولًا عرض أسعار مكتوبًا، والقرار لك."
  },
  "02f172b0dd21dfc5": {
   "en": "Your website: software, plugins and known weak spots",
@@ -5403,17 +5403,13 @@
   "en": "A check of your website, email and accounts, the fixes, and a report.",
   "t": "فحص موقعك الإلكتروني وبريدك الإلكتروني وحساباتك، والإصلاحات، وتقرير."
  },
- "3b38bb84ef9ee2bf": {
-  "en": "Under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>",
-  "t": "أقل من <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>"
- },
  "f5d69bd802e784bf": {
   "en": "What does an IT and cybersecurity audit cost?",
   "t": "كم تبلغ تكلفة تدقيق تقنية المعلومات والأمن السيبراني؟"
  },
- "cdfb077b38136351": {
-  "en": "The audit and the fixes together cost under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>, excluding VAT. If something needs more work, such as a move to new hosting or rebuilding part of a website, you get a written quote first. Nothing extra is done without your approval.",
-  "t": "تبلغ تكلفة التدقيق والإصلاح معًا أقل من <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>، غير شاملة ضريبة القيمة المضافة. وإذا تطلّب الأمر عملًا أكثر، مثل الانتقال إلى استضافة جديدة أو إعادة بناء جزء من الموقع، فستتلقى أولًا عرض أسعار مكتوبًا. ولا ننفذ أي عمل إضافي دون موافقتك."
+ "554f409ddc311c87": {
+  "en": "The audit and the fixes together cost <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>, excluding VAT. If something needs more work, such as a move to new hosting or rebuilding part of a website, you get a written quote first. Nothing extra is done without your approval.",
+  "t": "تبلغ تكلفة التدقيق والإصلاح معًا <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>، غير شاملة ضريبة القيمة المضافة. وإذا تطلّب الأمر عملًا أكثر، مثل الانتقال إلى استضافة جديدة أو إعادة بناء جزء من الموقع، فستتلقى أولًا عرض أسعار مكتوبًا. ولا ننفذ أي عمل إضافي دون موافقتك."
  },
  "eda1da37e99c6bb3": {
   "en": "Do you check websites you did not build?",
@@ -5439,25 +5435,25 @@
   "en": "IT & cybersecurity | Services | DRP BuildLab",
   "t": "تقنية المعلومات والأمن السيبراني | الخدمات | DRP BuildLab"
  },
- "906b296346d30649": {
-  "en": "We check your website, email and accounts for weak spots, and we fix what we find. One price for the audit and the fixes. Under €200.",
-  "t": "نفحص موقعك الإلكتروني وبريدك الإلكتروني وحساباتك بحثًا عن نقاط الضعف، ونصلح ما نجده. سعر واحد للفحص والإصلاح. أقل من 200 يورو."
+ "27865fadf5bf78db": {
+  "en": "We check your website, email and accounts for weak spots, and we fix what we find. One price for the audit and the fixes: €199.",
+  "t": "نفحص موقعك الإلكتروني وبريدك الإلكتروني وحساباتك بحثًا عن نقاط الضعف، ونصلح ما نجده. سعر واحد للفحص والإصلاح: 199 يورو."
  },
- "28b08baa721d3be2": {
-  "en": "A one-page website with contact form from <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, for under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>. Maintenance is optional at <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month. Everything else is priced on demand, in a quote made to measure.",
-  "t": "موقع إلكتروني من صفحة واحدة مزود بنموذج اتصال ابتداءً من <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. وتدقيق تقنية المعلومات والأمن السيبراني، شاملًا الإصلاح، بأقل من <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>. الصيانة اختيارية بتكلفة <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> شهريًّا. أما أسعار باقي الخدمات فتُحدد حسب الطلب، من خلال عرض أسعار مخصص."
+ "c4e7f6d4accde6f9": {
+  "en": "A one-page website with contact form from <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, for <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>. Maintenance is optional at <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month. Everything else is priced on demand, in a quote made to measure.",
+  "t": "موقع إلكتروني من صفحة واحدة مزود بنموذج اتصال ابتداءً من <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. وتدقيق تقنية المعلومات والأمن السيبراني، شاملًا الإصلاح، مقابل <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>. الصيانة اختيارية بتكلفة <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> شهريًّا. أما أسعار باقي الخدمات فتُحدد حسب الطلب، من خلال عرض أسعار مخصص."
  },
  "fb3244882d960256": {
   "en": "We check your website, email and accounts for weak spots, and we fix what we find. If something needs more work, you get a written quote first. <a href=\"/diensten/it-cybersecurity/\">See what is included</a>",
   "t": "نفحص موقعك الإلكتروني وبريدك الإلكتروني وحساباتك بحثًا عن نقاط الضعف، ونصلح ما نجده. وإذا تطلّب الأمر عملًا أكثر، فستتلقى أولًا عرض أسعار مكتوبًا. <a href=\"/diensten/it-cybersecurity/\">اطّلع على ما تشمله الخدمة</a>"
  },
- "334765fd942f54b8": {
-  "en": "Every website is made to measure, so the price depends on the work that goes into it. For new businesses, or those updating an existing site, our starter package begins at <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, costs under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>. Everything else is priced on demand, in a quote made to measure. Maintenance is optional: <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month.",
-  "t": "يتم تصميم كل موقع إلكتروني حسب الطلب، لذا يعتمد السعر على حجم العمل المطلوب. بالنسبة للشركات الجديدة، أو تلك التي ترغب في تحديث موقعها الحالي، تبدأ أسعار باقتنا المبدئية من <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. وتبلغ تكلفة تدقيق تقنية المعلومات والأمن السيبراني، شاملًا الإصلاح، أقل من <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>. أما باقي الخدمات، فيتم تحديد أسعارها حسب الطلب، من خلال عرض أسعار مخصص لكل حالة على حدة. الصيانة اختيارية: <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> شهريًّا."
+ "cafeecbcd58cdefe": {
+  "en": "Every website is made to measure, so the price depends on the work that goes into it. For new businesses, or those updating an existing site, our starter package begins at <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, costs <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>. Everything else is priced on demand, in a quote made to measure. Maintenance is optional: <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month.",
+  "t": "يتم تصميم كل موقع إلكتروني حسب الطلب، لذا يعتمد السعر على حجم العمل المطلوب. بالنسبة للشركات الجديدة، أو تلك التي ترغب في تحديث موقعها الحالي، تبدأ أسعار باقتنا المبدئية من <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. وتبلغ تكلفة تدقيق تقنية المعلومات والأمن السيبراني، شاملًا الإصلاح، <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>. أما باقي الخدمات، فيتم تحديد أسعارها حسب الطلب، من خلال عرض أسعار مخصص لكل حالة على حدة. الصيانة اختيارية: <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> شهريًّا."
  },
- "ced429ec11ffda0f": {
-  "en": "A one-page website from €499, an IT and cybersecurity audit with fixes for under €200, optional maintenance at €29 a month. Everything else on demand.",
-  "t": "موقع إلكتروني من صفحة واحدة ابتداءً من 499 يورو، وتدقيق تقنية المعلومات والأمن السيبراني مع الإصلاح بأقل من 200 يورو، وصيانة اختيارية مقابل 29 يورو شهريًّا. وكل ما عدا ذلك حسب الطلب."
+ "00a4ef755145f5ec": {
+  "en": "A one-page website from €499, an IT and cybersecurity audit with fixes for €199, optional maintenance at €29 a month. Everything else on demand.",
+  "t": "موقع إلكتروني من صفحة واحدة ابتداءً من 499 يورو، وتدقيق تقنية المعلومات والأمن السيبراني مع الإصلاح مقابل 199 يورو، وصيانة اختيارية مقابل 29 يورو شهريًّا. وكل ما عدا ذلك حسب الطلب."
  },
  "1b70232be7d561be": {
   "en": "Your SSL certificate: valid and set up correctly",
