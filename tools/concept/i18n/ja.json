@@ -5339,9 +5339,9 @@
   "en": "We check your website, email and accounts for weak spots, and we fix what we find. One price for the audit and the fixes.",
   "t": "ウェブサイト、メール、アカウントの弱点を確認し、見つかった問題を修正いたします。診断と修正を合わせた一つの料金です。"
  },
- "2508d6b2cb6b5d88": {
-  "en": "under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>",
-  "t": "<span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>未満"
+ "73b3883e8fddd1f8": {
+  "en": "for <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>",
+  "t": "<span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>"
  },
  "8baa7180674f5165": {
   "en": "Cybersecurity, logo, SEO…",
@@ -5371,9 +5371,9 @@
   "en": "Request a security audit <span class=\"arr\" aria-hidden=\"true\">→</span>",
   "t": "セキュリティ診断を申し込む <span class=\"arr\" aria-hidden=\"true\">→</span>"
  },
- "7603beaac84e9b3f": {
-  "en": "The audit and the fixes together cost <strong style=\"color:var(--ink)\">under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span></strong>. If something needs more work than that, you get a written quote first, and you decide.",
-  "t": "診断と修正を合わせて<strong style=\"color:var(--ink)\"><span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>未満</strong>です。それ以上の作業が必要な場合は、先に書面でお見積もりをお送りし、お客様にご判断いただきます。"
+ "f1410ceaf9b813c7": {
+  "en": "The audit and the fixes together cost <strong style=\"color:var(--ink)\"><span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span></strong>. If something needs more work, you get a written quote first, and you decide.",
+  "t": "診断と修正を合わせて<strong style=\"color:var(--ink)\"><span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span></strong>です。それ以上の作業が必要な場合は、先に書面でお見積もりをお送りし、お客様にご判断いただきます。"
  },
  "02f172b0dd21dfc5": {
   "en": "Your website: software, plugins and known weak spots",
@@ -5403,17 +5403,13 @@
   "en": "A check of your website, email and accounts, the fixes, and a report.",
   "t": "ウェブサイト、メール、アカウントの確認と修正、および報告書。"
  },
- "3b38bb84ef9ee2bf": {
-  "en": "Under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>",
-  "t": "<span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>未満"
- },
  "f5d69bd802e784bf": {
   "en": "What does an IT and cybersecurity audit cost?",
   "t": "IT・サイバーセキュリティ診断の費用はいくらですか？"
  },
- "cdfb077b38136351": {
-  "en": "The audit and the fixes together cost under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>, excluding VAT. If something needs more work, such as a move to new hosting or rebuilding part of a website, you get a written quote first. Nothing extra is done without your approval.",
-  "t": "診断と修正を合わせて<span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>未満（税別）です。新しいホスティングへの移行やウェブサイトの一部の作り直しなど、それ以上の作業が必要な場合は、先に書面でお見積もりをお送りします。お客様の承認なしに追加作業を行うことはありません。"
+ "554f409ddc311c87": {
+  "en": "The audit and the fixes together cost <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>, excluding VAT. If something needs more work, such as a move to new hosting or rebuilding part of a website, you get a written quote first. Nothing extra is done without your approval.",
+  "t": "診断と修正を合わせて<span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>（税別）です。新しいホスティングへの移行やウェブサイトの一部の作り直しなど、それ以上の作業が必要な場合は、先に書面でお見積もりをお送りします。お客様の承認なしに追加作業を行うことはありません。"
  },
  "eda1da37e99c6bb3": {
   "en": "Do you check websites you did not build?",
@@ -5439,25 +5435,25 @@
   "en": "IT & cybersecurity | Services | DRP BuildLab",
   "t": "IT・サイバーセキュリティ | サービス | DRP BuildLab"
  },
- "906b296346d30649": {
-  "en": "We check your website, email and accounts for weak spots, and we fix what we find. One price for the audit and the fixes. Under €200.",
-  "t": "ウェブサイト、メール、アカウントの弱点を確認し、見つかった問題を修正いたします。診断と修正を合わせた一つの料金です。200ユーロ未満。"
+ "27865fadf5bf78db": {
+  "en": "We check your website, email and accounts for weak spots, and we fix what we find. One price for the audit and the fixes: €199.",
+  "t": "ウェブサイト、メール、アカウントの弱点を確認し、見つかった問題を修正いたします。診断と修正を合わせた一つの料金は199ユーロです。"
  },
- "28b08baa721d3be2": {
-  "en": "A one-page website with contact form from <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, for under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>. Maintenance is optional at <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month. Everything else is priced on demand, in a quote made to measure.",
-  "t": "お問い合わせフォーム付きの1ページ構成のウェブサイトは<span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>からご利用いただけます。IT・サイバーセキュリティ診断は、修正込みで<span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>未満です。メンテナンスはオプションで、月額<span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span>です。それ以外については、お客様のご要望に応じてお見積もりさせていただきます。"
+ "c4e7f6d4accde6f9": {
+  "en": "A one-page website with contact form from <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, for <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>. Maintenance is optional at <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month. Everything else is priced on demand, in a quote made to measure.",
+  "t": "お問い合わせフォーム付きの1ページ構成のウェブサイトは<span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>からご利用いただけます。IT・サイバーセキュリティ診断は、修正込みで<span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>です。メンテナンスはオプションで、月額<span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span>です。それ以外については、お客様のご要望に応じてお見積もりさせていただきます。"
  },
  "fb3244882d960256": {
   "en": "We check your website, email and accounts for weak spots, and we fix what we find. If something needs more work, you get a written quote first. <a href=\"/diensten/it-cybersecurity/\">See what is included</a>",
   "t": "ウェブサイト、メール、アカウントの弱点を確認し、見つかった問題を修正いたします。それ以上の作業が必要な場合は、先に書面でお見積もりをお送りします。<a href=\"/diensten/it-cybersecurity/\">サービス内容を見る</a>"
  },
- "334765fd942f54b8": {
-  "en": "Every website is made to measure, so the price depends on the work that goes into it. For new businesses, or those updating an existing site, our starter package begins at <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, costs under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>. Everything else is priced on demand, in a quote made to measure. Maintenance is optional: <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month.",
-  "t": "すべてのウェブサイトはオーダーメイドで制作されるため、価格は制作にかかる作業量によって異なります。新規事業や既存サイトの更新をご検討中の場合、当社のスターターパッケージは<span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>からご利用いただけます。IT・サイバーセキュリティ診断は、修正込みで<span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>未満です。それ以外のご依頼については、ご要望に応じて個別に作成するお見積もりに基づき、価格を決定いたします。メンテナンスはオプションで、月額<span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span>です。"
+ "cafeecbcd58cdefe": {
+  "en": "Every website is made to measure, so the price depends on the work that goes into it. For new businesses, or those updating an existing site, our starter package begins at <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, costs <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>. Everything else is priced on demand, in a quote made to measure. Maintenance is optional: <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month.",
+  "t": "すべてのウェブサイトはオーダーメイドで制作されるため、価格は制作にかかる作業量によって異なります。新規事業や既存サイトの更新をご検討中の場合、当社のスターターパッケージは<span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>からご利用いただけます。IT・サイバーセキュリティ診断は、修正込みで<span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>です。それ以外のご依頼については、ご要望に応じて個別に作成するお見積もりに基づき、価格を決定いたします。メンテナンスはオプションで、月額<span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span>です。"
  },
- "ced429ec11ffda0f": {
-  "en": "A one-page website from €499, an IT and cybersecurity audit with fixes for under €200, optional maintenance at €29 a month. Everything else on demand.",
-  "t": "1ページのウェブサイトは499ユーロから、修正込みのIT・サイバーセキュリティ診断は200ユーロ未満、オプションのメンテナンスは月額29ユーロ。その他はすべてご要望に応じて承ります。"
+ "00a4ef755145f5ec": {
+  "en": "A one-page website from €499, an IT and cybersecurity audit with fixes for €199, optional maintenance at €29 a month. Everything else on demand.",
+  "t": "1ページのウェブサイトは499ユーロから、修正込みのIT・サイバーセキュリティ診断は199ユーロ、オプションのメンテナンスは月額29ユーロ。その他はすべてご要望に応じて承ります。"
  },
  "1b70232be7d561be": {
   "en": "Your SSL certificate: valid and set up correctly",

@@ -5339,9 +5339,9 @@
   "en": "We check your website, email and accounts for weak spots, and we fix what we find. One price for the audit and the fixes.",
   "t": "Ons kyk na swak plekke in jou webwerf, e-pos en rekeninge, en ons maak reg wat ons vind. Een prys vir die oudit en die regstellings."
  },
- "2508d6b2cb6b5d88": {
-  "en": "under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>",
-  "t": "onder <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>"
+ "73b3883e8fddd1f8": {
+  "en": "for <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>",
+  "t": "vir <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>"
  },
  "8baa7180674f5165": {
   "en": "Cybersecurity, logo, SEO…",
@@ -5371,9 +5371,9 @@
   "en": "Request a security audit <span class=\"arr\" aria-hidden=\"true\">→</span>",
   "t": "Vra 'n sekuriteitsoudit aan <span class=\"arr\" aria-hidden=\"true\">→</span>"
  },
- "7603beaac84e9b3f": {
-  "en": "The audit and the fixes together cost <strong style=\"color:var(--ink)\">under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span></strong>. If something needs more work than that, you get a written quote first, and you decide.",
-  "t": "Die oudit en die regstellings kos saam <strong style=\"color:var(--ink)\">minder as <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span></strong>. As iets meer werk verg, kry jy eers 'n geskrewe kwotasie, en jy besluit."
+ "f1410ceaf9b813c7": {
+  "en": "The audit and the fixes together cost <strong style=\"color:var(--ink)\"><span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span></strong>. If something needs more work, you get a written quote first, and you decide.",
+  "t": "Die oudit en die regstellings kos saam <strong style=\"color:var(--ink)\"><span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span></strong>. As iets meer werk verg, kry jy eers 'n geskrewe kwotasie, en jy besluit."
  },
  "02f172b0dd21dfc5": {
   "en": "Your website: software, plugins and known weak spots",
@@ -5403,17 +5403,13 @@
   "en": "A check of your website, email and accounts, the fixes, and a report.",
   "t": "'n Kontrole van jou webwerf, e-pos en rekeninge, die regstellings en 'n verslag."
  },
- "3b38bb84ef9ee2bf": {
-  "en": "Under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>",
-  "t": "Onder <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>"
- },
  "f5d69bd802e784bf": {
   "en": "What does an IT and cybersecurity audit cost?",
   "t": "Wat kos 'n IT- en kubersekuriteitsoudit?"
  },
- "cdfb077b38136351": {
-  "en": "The audit and the fixes together cost under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>, excluding VAT. If something needs more work, such as a move to new hosting or rebuilding part of a website, you get a written quote first. Nothing extra is done without your approval.",
-  "t": "Die oudit en die regstellings kos saam minder as <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>, BTW uitgesluit. As iets meer werk verg, soos 'n skuif na nuwe hosting of die herbou van 'n deel van 'n webwerf, kry jy eers 'n geskrewe kwotasie. Niks ekstra word sonder jou goedkeuring gedoen nie."
+ "554f409ddc311c87": {
+  "en": "The audit and the fixes together cost <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>, excluding VAT. If something needs more work, such as a move to new hosting or rebuilding part of a website, you get a written quote first. Nothing extra is done without your approval.",
+  "t": "Die oudit en die regstellings kos saam <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>, BTW uitgesluit. As iets meer werk verg, soos 'n skuif na nuwe hosting of die herbou van 'n deel van 'n webwerf, kry jy eers 'n geskrewe kwotasie. Niks ekstra word sonder jou goedkeuring gedoen nie."
  },
  "eda1da37e99c6bb3": {
   "en": "Do you check websites you did not build?",
@@ -5439,25 +5435,25 @@
   "en": "IT & cybersecurity | Services | DRP BuildLab",
   "t": "IT & kubersekuriteit | Dienste | DRP BuildLab"
  },
- "906b296346d30649": {
-  "en": "We check your website, email and accounts for weak spots, and we fix what we find. One price for the audit and the fixes. Under €200.",
-  "t": "Ons kyk na swak plekke in jou webwerf, e-pos en rekeninge, en ons maak reg wat ons vind. Een prys vir die oudit en die regstellings. Onder €200."
+ "27865fadf5bf78db": {
+  "en": "We check your website, email and accounts for weak spots, and we fix what we find. One price for the audit and the fixes: €199.",
+  "t": "Ons kyk na swak plekke in jou webwerf, e-pos en rekeninge, en ons maak reg wat ons vind. Een prys vir die oudit en die regstellings: €199."
  },
- "28b08baa721d3be2": {
-  "en": "A one-page website with contact form from <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, for under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>. Maintenance is optional at <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month. Everything else is priced on demand, in a quote made to measure.",
-  "t": "'n Eenbladsy-webwerf met kontakvorm vanaf <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. 'n IT- en kubersekuriteitsoudit, regstellings ingesluit, vir minder as <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>. Onderhoud is opsioneel teen <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> per maand. Alles anders word op versoek geprys in 'n pasgemaakte kwotasie."
+ "c4e7f6d4accde6f9": {
+  "en": "A one-page website with contact form from <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, for <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>. Maintenance is optional at <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month. Everything else is priced on demand, in a quote made to measure.",
+  "t": "'n Eenbladsy-webwerf met kontakvorm vanaf <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. 'n IT- en kubersekuriteitsoudit, regstellings ingesluit, vir <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>. Onderhoud is opsioneel teen <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> per maand. Alles anders word op versoek geprys in 'n pasgemaakte kwotasie."
  },
  "fb3244882d960256": {
   "en": "We check your website, email and accounts for weak spots, and we fix what we find. If something needs more work, you get a written quote first. <a href=\"/diensten/it-cybersecurity/\">See what is included</a>",
   "t": "Ons kyk na swak plekke in jou webwerf, e-pos en rekeninge, en ons maak reg wat ons vind. As iets meer werk verg, kry jy eers 'n geskrewe kwotasie. <a href=\"/diensten/it-cybersecurity/\">Sien wat ingesluit is</a>"
  },
- "334765fd942f54b8": {
-  "en": "Every website is made to measure, so the price depends on the work that goes into it. For new businesses, or those updating an existing site, our starter package begins at <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, costs under <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>. Everything else is priced on demand, in a quote made to measure. Maintenance is optional: <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month.",
-  "t": "Elke webwerf word op maat gemaak, so die prys hang af van die werk wat daaraan bestee word. Vir nuwe besighede, of dié wat 'n bestaande webwerf opdateer, begin ons beginpakket by <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. 'n IT- en kubersekuriteitsoudit, regstellings ingesluit, kos minder as <span class=\"money\" data-eur=\"200\" data-cap=\"\" translate=\"no\">€200</span>. Alles anders word op versoek geprys, in 'n op maat gemaakte kwotasie. Onderhoud is opsioneel: <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> per maand."
+ "cafeecbcd58cdefe": {
+  "en": "Every website is made to measure, so the price depends on the work that goes into it. For new businesses, or those updating an existing site, our starter package begins at <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. An IT and cybersecurity audit, fixes included, costs <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>. Everything else is priced on demand, in a quote made to measure. Maintenance is optional: <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> a month.",
+  "t": "Elke webwerf word op maat gemaak, so die prys hang af van die werk wat daaraan bestee word. Vir nuwe besighede, of dié wat 'n bestaande webwerf opdateer, begin ons beginpakket by <span class=\"money\" data-eur=\"499\" translate=\"no\">€499</span>. 'n IT- en kubersekuriteitsoudit, regstellings ingesluit, kos <span class=\"money\" data-eur=\"199\" translate=\"no\">€199</span>. Alles anders word op versoek geprys, in 'n op maat gemaakte kwotasie. Onderhoud is opsioneel: <span class=\"money\" data-eur=\"29\" translate=\"no\">€29</span> per maand."
  },
- "ced429ec11ffda0f": {
-  "en": "A one-page website from €499, an IT and cybersecurity audit with fixes for under €200, optional maintenance at €29 a month. Everything else on demand.",
-  "t": "'n Eenbladsy-webwerf vanaf €499, 'n IT- en kubersekuriteitsoudit met regstellings vir minder as €200, opsionele onderhoud teen €29 per maand. Alles anders op aanvraag."
+ "00a4ef755145f5ec": {
+  "en": "A one-page website from €499, an IT and cybersecurity audit with fixes for €199, optional maintenance at €29 a month. Everything else on demand.",
+  "t": "'n Eenbladsy-webwerf vanaf €499, 'n IT- en kubersekuriteitsoudit met regstellings vir €199, opsionele onderhoud teen €29 per maand. Alles anders op aanvraag."
  },
  "1b70232be7d561be": {
   "en": "Your SSL certificate: valid and set up correctly",
